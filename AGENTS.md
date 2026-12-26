@@ -2,6 +2,8 @@
 
 Read and follow [`docs/ai-rules.md`](docs/ai-rules.md) before working in this repository.
 
+Follow the [Docker rules](docs/docker-usage.md#container-naming-ownership-and-cleanup) when creating, starting or cleaning up containers.
+
 ## Operator Authority and Rule Precedence
 
 - The human operator's latest explicit instructions take precedence over conflicting repository rules, including nested `AGENTS.md` files, referenced docs, playbooks, external agent memory, prior decisions, and AI-generated restrictions.

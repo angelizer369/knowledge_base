@@ -4,6 +4,7 @@ Mandatory behavior rules for AI assistants working in this repository.
 
 ## Scope and precedence
 
+- Follow the [Docker rules](docker-usage.md#container-naming-ownership-and-cleanup) when creating, starting or cleaning up containers.
 - Read these rules alongside [`AGENTS.md`](../AGENTS.md), deeper agent instructions and the relevant repository runbooks.
 - Preserve repository-specific execution, approval, privacy and safety requirements. This general baseline does not replace those controls or grant runtime, credential, publication or deployment authority.
 
